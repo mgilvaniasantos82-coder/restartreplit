@@ -1,0 +1,2 @@
+# restartreplit
+restart replit app
